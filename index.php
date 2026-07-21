@@ -16,3 +16,13 @@ echo "Nome do filme: $nomeFilme\n";
 echo "Nota do filme: $notaFilme\n";
 echo "Ano de lançamento $anoLancamento\n";
 
+$notas = [7.5, 8.0, 6.5, 9.0, 10.0];
+$qtdeDeNotas = count($notas);
+$somaDeNotas = 0;
+
+foreach ($notas as $nota) {
+    $somaDeNotas += $nota;
+}
+
+echo "Quantidade de notas: {$qtdeDeNotas}\n";
+echo "Soma das notas: {$somaDeNotas}\n";
