@@ -23,5 +23,3 @@ $tempFahrenheit = $tempCelcius *1.8 + 32;
 echo "Nome: $meuNome\n";
 echo "Metro pra centímentro: $centimento\n";
 echo "Celcius para fahrenheit $tempFahrenheit\n";
-
-
