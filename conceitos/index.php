@@ -1,7 +1,18 @@
 <?php
 
+require_once __DIR__ . '/../src/funcoes.php';
+
 echo "Bem vindo (a) ao Screen match!
 ";
+
+$filme = criaFilme(
+    nome: "Thor",
+    anoLancamento: 2020,
+    nota: 7.9,
+    genero: "super herói",
+);
+
+echo "Filme criado: {$filme->nome} ({$filme->anoLancamento}) - nota {$filme->nota} - {$filme->genero}\n";
 
 $nomeFilme = "Top Gun - Maverick";
 $anoLancamento = $argv[1] ?? 2022;
@@ -26,3 +37,5 @@ foreach ($notas as $nota) {
 
 echo "Quantidade de notas: {$qtdeDeNotas}\n";
 echo "Soma das notas: {$somaDeNotas}\n";
+
+var_dump($filme -> nome);

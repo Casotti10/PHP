@@ -1,5 +1,7 @@
 <?php
 
+require_once __DIR__ . '/../src/funcoes.php';
+
 function exibeMensagemLancamento(int $ano): void
 {
     if ($ano > 2022) {
@@ -38,6 +40,9 @@ if ($quantidadeDeNotas > 0) {
 }
 
 
+$filme = criaFilme(nome: "Thor", anoLancamento: 2020, nota: 7.9, genero: "super herói",);
+
+$carro = criaCarro("fordKA", 2025, casual );
 
 echo "Nome do filme: $nomeFilme\n";
 echo "Nota do filme: $notaFilme\n";
@@ -54,12 +59,3 @@ $genero = match ($nomeFilme) {
 };
 
 echo "O gênero do filme é: $genero\n";
-
-$filme = [
-    "nome" => "Thor: Ragnarok",
-    "ano" => 2021,
-    "nota" => 7.8,
-    "genero" => "super-herói",
-];
-
-echo "Ano do filme do array: " . $filme["ano"] . "\n";
