@@ -2,7 +2,7 @@
 
 require_once __DIR__ . '/modelo/Filme.php';
 
-function  criaFilme (string $nome, int $anoLancamento, float $nota, string $genero): Filme
+function criaFilme (string $nome, int $anoLancamento, float $nota, string $genero): Filme
 {
     $filme = new Filme();
     $filme -> nome = $nome;

@@ -1,0 +1,16 @@
+<?php
+
+namespace ScreenMatch\calculos;
+
+use ScreenMatch\modelo\Avaliavel ;
+
+class ConversorNotaEstrela
+{
+    public function converte(Avaliavel $avaliavel): float
+    {
+        $nota = $avaliavel-> media();
+        return round($nota) /2;
+    }
+
+}
+
