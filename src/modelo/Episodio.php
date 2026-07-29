@@ -1,7 +1,8 @@
 <?php
+
 namespace ScreenMatch\modelo;
 
-class Episodio  {
+class Episodio implements Avaliavel {
 
     use ComAvaliacao;
 

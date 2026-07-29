@@ -1,21 +1,14 @@
 <?php
 
-require __DIR__ . "/modelo/ComAvaliacao.php";
-require __DIR__ . "/modelo/Genero.php";
-require __DIR__ . "/modelo/Avaliavel.php";
-require __DIR__ . "/modelo/Titulo.php";
-require __DIR__ . "/modelo/Filme.php";
-require __DIR__ . "/modelo/Serie.php";
-require __DIR__ . "/modelo/Episodio.php";
-require __DIR__ . "/calculos/CalculadoraDeMaratona.php";
-require __DIR__ . "/calculos/ConversorNotaEstrela.php";
+require __DIR__ . '/../autoload.php';
 
-use ScreenMatch\Modelo\{
-    Filme, Episodio, Serie, Genero,
+use ScreenMatch\modelo\{
+    Filme, Episodio, Serie, Genero
 };
 use ScreenMatch\calculos\{
+    CalculadoraDeMaratona, ConversorNotaEstrela
+};
 
-}
 echo "Bem vindo ao ScreenMatch\n";
 
 $filme = new Filme(
